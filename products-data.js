@@ -6,7 +6,7 @@ const products = [
       "Phân bón từ rác rau tươi, giàu nitơ và các chất hữu cơ. Giúp cải thiện độ phì của đất nhanh chóng, cung cấp dinh dưỡng toàn diện cho cây trồng.",
     price: 50000,
     image: "🥬",
-    imageUrl: "/product-1-vegetable-waste.jpg",
+    imageUrl: "product-1-vegetable-waste.jpg",
     benefits: ["Giàu nitơ", "Phân hủy nhanh", "Tăng độ phì", "An toàn cho cây"],
     composition: ["Rau cải", "Cà chua", "Cà rốt", "Lá rau", "Chất hữu cơ"],
     usage:
@@ -20,7 +20,7 @@ const products = [
       "Phân bón từ lá cây khô, cung cấp khoáng chất và hữu cơ. Lý tưởng cho các loại cây trồng, giúp giữ ẩm và phát triển vi sinh có lợi.",
     price: 45000,
     image: "🍂",
-    imageUrl: "/product-2-leaf-fertilizer.jpg",
+    imageUrl: "product-2-leaf-fertilizer.jpg",
     benefits: [
       "Giàu khoáng chất",
       "Phân hủy chậm",
@@ -39,7 +39,7 @@ const products = [
       "Phân bón từ vỏ trái cây, giàu kali và các chất dinh dưỡng. Tăng cường sức khỏe cây trồng, cải thiện chất lượng quả và hỗ trợ miễn dịch.",
     price: 55000,
     image: "🍊",
-    imageUrl: "/product-3-fruit-peel.jpg",
+    imageUrl: "product-3-fruit-peel.jpg",
     benefits: [
       "Giàu kali",
       "Tăng sức khỏe cây",
@@ -58,7 +58,7 @@ const products = [
       "Hỗn hợp phân bón từ nhiều nguyên liệu tự nhiên khác nhau. Cung cấp đầy đủ dinh dưỡng cho đất, phục hồi nhanh chóng và hiệu quả cao.",
     price: 65000,
     image: "🌱",
-    imageUrl: "/product-4-mixed-fertilizer.jpg",
+    imageUrl: "product-4-mixed-fertilizer.jpg",
     benefits: [
       "Cân bằng dinh dưỡng",
       "Phục hồi nhanh",
@@ -77,7 +77,7 @@ const products = [
       "Phân bón từ cỏ khô, giàu chất hữu cơ. Giúp cải thiện cấu trúc đất, giữ ẩm tốt và giá rẻ, dễ sử dụng.",
     price: 40000,
     image: "🌾",
-    imageUrl: "/product-5-grass-fertilizer.jpg",
+    imageUrl: "product-5-grass-fertilizer.jpg",
     benefits: ["Giữ ẩm tốt", "Cải thiện cấu trúc", "Giá rẻ", "Dễ sử dụng"],
     composition: ["Cỏ khô", "Cỏ cắt", "Chất hữu cơ", "Sợi thực vật"],
     usage:
@@ -91,7 +91,7 @@ const products = [
       "Phân bón từ thực vật hữu cơ khác nhau. Cung cấp các chất vi lượng cần thiết, phát triển toàn diện, an toàn và bền vững.",
     price: 60000,
     image: "🌿",
-    imageUrl: "/product-6-plant-fertilizer.jpg",
+    imageUrl: "product-6-plant-fertilizer.jpg",
     benefits: ["Chất vi lượng", "Phát triển toàn diện", "An toàn", "Bền vững"],
     composition: [
       "Thân cây",
